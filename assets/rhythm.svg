@@ -1,1 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1100" height="335" viewBox="0 0 1100 335" role="img"><title>Activity rhythm and languages</title><desc>Monthly contribution counts and public original repositories grouped by primary language.</desc><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:#edf5ff}.muted{fill:#8eabc3}.mono{font-family:"SF Mono",Monaco,"Cascadia Code","Roboto Mono",Consolas,monospace;letter-spacing:1.5px}</style><rect width="1100" height="335" rx="24" fill="#07131f" stroke="#1c3a50" stroke-width="1.5"/><text x="36" y="40" font-size="15" class="mono">THE BUILD RHYTHM</text><text x="36" y="67" font-size="14" class="muted">Contributions per month</text><text x="700" y="40" font-size="15" class="mono">TOOLS OF THE TRADE</text><text x="700" y="67" font-size="14" class="muted">Public original repos · primary language</text><rect x="38" y="248" width="28" height="2" rx="4" fill="#0caaf5"/><text x="38" y="239" font-size="10" class="muted">0</text><text x="38" y="274" font-size="11" class="muted">12</text><rect x="84" y="248" width="28" height="2" rx="4" fill="#0caaf5"/><text x="84" y="239" font-size="10" class="muted">0</text><text x="84" y="274" font-size="11" class="muted">01</text><rect x="130" y="248" width="28" height="2" rx="4" fill="#0caaf5"/><text x="130" y="239" font-size="10" class="muted">0</text><text x="130" y="274" font-size="11" class="muted">02</text><rect x="176" y="248" width="28" height="2" rx="4" fill="#0caaf5"/><text x="176" y="239" font-size="10" class="muted">0</text><text x="176" y="274" font-size="11" class="muted">03</text><rect x="222" y="221.2520325203252" width="28" height="26.747967479674795" rx="4" fill="#0caaf5"/><text x="222" y="212.2520325203252" font-size="10" class="muted">47</text><text x="222" y="274" font-size="11" class="muted">04</text><rect x="268" y="200.1951219512195" width="28" height="47.80487804878049" rx="4" fill="#0caaf5"/><text x="268" y="191.1951219512195" font-size="10" class="muted">84</text><text x="268" y="274" font-size="11" class="muted">05</text><rect x="314" y="233.2032520325203" width="28" height="14.796747967479675" rx="4" fill="#0caaf5"/><text x="314" y="224.2032520325203" font-size="10" class="muted">26</text><text x="314" y="274" font-size="11" class="muted">06</text><rect x="360" y="248" width="28" height="2" rx="4" fill="#0caaf5"/><text x="360" y="239" font-size="10" class="muted">0</text><text x="360" y="274" font-size="11" class="muted">07</text><rect x="406" y="108" width="28" height="140" rx="4" fill="#0caaf5"/><text x="406" y="99" font-size="10" class="muted">246</text><text x="406" y="274" font-size="11" class="muted">08</text><rect x="452" y="174.0162601626016" width="28" height="73.98373983739837" rx="4" fill="#0caaf5"/><text x="452" y="165.0162601626016" font-size="10" class="muted">130</text><text x="452" y="274" font-size="11" class="muted">09</text><rect x="498" y="132.47154471544715" width="28" height="115.52845528455285" rx="4" fill="#0caaf5"/><text x="498" y="123.47154471544715" font-size="10" class="muted">203</text><text x="498" y="274" font-size="11" class="muted">10</text><rect x="544" y="237.7560975609756" width="28" height="10.24390243902439" rx="4" fill="#0caaf5"/><text x="544" y="228.7560975609756" font-size="10" class="muted">18</text><text x="544" y="274" font-size="11" class="muted">11</text><rect x="590" y="246.8617886178862" width="28" height="2" rx="4" fill="#0caaf5"/><text x="590" y="237.8617886178862" font-size="10" class="muted">2</text><text x="590" y="274" font-size="11" class="muted">12</text><text x="700" y="105" font-size="14" class="">Python</text><text x="1030" y="105" font-size="14" class="muted">10</text><rect x="800" y="95" width="210" height="10" rx="5" fill="#09a9f4"/><text x="700" y="142" font-size="14" class="">Swift</text><text x="1030" y="142" font-size="14" class="muted">8</text><rect x="800" y="132" width="168" height="10" rx="5" fill="#57c6f7"/><text x="700" y="179" font-size="14" class="">TypeScript</text><text x="1030" y="179" font-size="14" class="muted">6</text><rect x="800" y="169" width="126" height="10" rx="5" fill="#90e0ff"/><text x="700" y="216" font-size="14" class="">Kotlin</text><text x="1030" y="216" font-size="14" class="muted">5</text><rect x="800" y="206" width="105" height="10" rx="5" fill="#347cbb"/><text x="700" y="253" font-size="14" class="">JavaScript</text><text x="1030" y="253" font-size="14" class="muted">4</text><rect x="800" y="243" width="84" height="10" rx="5" fill="#506a86"/><text x="38" y="313" font-size="12" class="muted">Snapshot 2026-12-21 · 69 public repositories · 53 originals · 16 forks</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="278" viewBox="0 0 1200 278" role="img" aria-labelledby="title desc">
+<title id="title">GitHub activity from 23 DEC 2025 to 21 DEC 2026</title>
+<desc id="desc">756 contributions on 95 days. 53 public repositories excluding forks. Each bar is one week, oldest first.</desc>
+<style>
+  text{font: bold 23px Menlo,Consolas,monospace;letter-spacing:1px;fill:#102d30}
+  .big{font:900 65px Helvetica,Arial,sans-serif;letter-spacing:-2px}
+</style>
+<defs>
+  <clipPath id="ticket"><path d="M20 0H893a24 24 0 0 0 48 0H1180q20 0 20 20v238q0 20-20 20H941a24 24 0 0 0-48 0H20q-20 0-20-20V20Q0 0 20 0Z"/></clipPath>
+</defs>
+<g clip-path="url(#ticket)">
+  <rect width="1200" height="278" fill="#fff2d6"/>
+  <rect x="917" width="283" height="278" fill="#fa4927"/>
+  <path d="M917 25V253" stroke="#102d30" stroke-width="4" stroke-dasharray="10 8"/>
+  <text x="48" y="49">GITHUB / 52 WEEKS</text>
+  <text x="872" y="49" text-anchor="end">23 DEC 2025 → 21 DEC 2026</text>
+  <path d="M48 68H875" stroke="#102d30" stroke-width="2"/>
+  <text class="big" x="46" y="132">756</text>
+  <text class="big" x="359" y="132">95</text>
+  <text class="big" x="616" y="132">53</text>
+  <text x="48" y="165">CONTRIBUTIONS</text>
+  <text x="360" y="165">ACTIVE DAYS</text>
+  <text x="619" y="165">ORIGINAL REPOS</text>
+  <rect x="48" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 1: 0</title></rect>
+  <rect x="64" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 2: 0</title></rect>
+  <rect x="80" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 3: 0</title></rect>
+  <rect x="96" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 4: 0</title></rect>
+  <rect x="112" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 5: 0</title></rect>
+  <rect x="128" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 6: 0</title></rect>
+  <rect x="144" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 7: 0</title></rect>
+  <rect x="160" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 8: 0</title></rect>
+  <rect x="176" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 9: 0</title></rect>
+  <rect x="192" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 10: 0</title></rect>
+  <rect x="208" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 11: 0</title></rect>
+  <rect x="224" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 12: 0</title></rect>
+  <rect x="240" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 13: 0</title></rect>
+  <rect x="256" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 14: 0</title></rect>
+  <rect x="272" y="230" width="11" height="13" fill="#102d30"><title>Week 15: 15</title></rect>
+  <rect x="288" y="233" width="11" height="10" fill="#102d30"><title>Week 16: 10</title></rect>
+  <rect x="304" y="233" width="11" height="10" fill="#102d30"><title>Week 17: 9</title></rect>
+  <rect x="320" y="232" width="11" height="11" fill="#102d30"><title>Week 18: 12</title></rect>
+  <rect x="336" y="233" width="11" height="10" fill="#102d30"><title>Week 19: 10</title></rect>
+  <rect x="352" y="236" width="11" height="7" fill="#102d30"><title>Week 20: 3</title></rect>
+  <rect x="368" y="230" width="11" height="13" fill="#102d30"><title>Week 21: 16</title></rect>
+  <rect x="384" y="209" width="11" height="34" fill="#102d30"><title>Week 22: 55</title></rect>
+  <rect x="400" y="237" width="11" height="6" fill="#102d30"><title>Week 23: 1</title></rect>
+  <rect x="416" y="233" width="11" height="10" fill="#102d30"><title>Week 24: 10</title></rect>
+  <rect x="432" y="236" width="11" height="7" fill="#102d30"><title>Week 25: 4</title></rect>
+  <rect x="448" y="233" width="11" height="10" fill="#102d30"><title>Week 26: 10</title></rect>
+  <rect x="464" y="237" width="11" height="6" fill="#102d30"><title>Week 27: 2</title></rect>
+  <rect x="480" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 28: 0</title></rect>
+  <rect x="496" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 29: 0</title></rect>
+  <rect x="512" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 30: 0</title></rect>
+  <rect x="528" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 31: 0</title></rect>
+  <rect x="544" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 32: 0</title></rect>
+  <rect x="560" y="236" width="11" height="7" fill="#102d30"><title>Week 33: 3</title></rect>
+  <rect x="576" y="233" width="11" height="10" fill="#102d30"><title>Week 34: 9</title></rect>
+  <rect x="592" y="181" width="11" height="62" fill="#102d30"><title>Week 35: 108</title></rect>
+  <rect x="608" y="172" width="11" height="71" fill="#fa4927"><title>Week 36: 126</title></rect>
+  <rect x="624" y="200" width="11" height="43" fill="#102d30"><title>Week 37: 72</title></rect>
+  <rect x="640" y="226" width="11" height="17" fill="#102d30"><title>Week 38: 22</title></rect>
+  <rect x="656" y="232" width="11" height="11" fill="#102d30"><title>Week 39: 11</title></rect>
+  <rect x="672" y="231" width="11" height="12" fill="#102d30"><title>Week 40: 14</title></rect>
+  <rect x="688" y="189" width="11" height="54" fill="#102d30"><title>Week 41: 93</title></rect>
+  <rect x="704" y="199" width="11" height="44" fill="#102d30"><title>Week 42: 74</title></rect>
+  <rect x="720" y="236" width="11" height="7" fill="#102d30"><title>Week 43: 4</title></rect>
+  <rect x="736" y="237" width="11" height="6" fill="#102d30"><title>Week 44: 1</title></rect>
+  <rect x="752" y="215" width="11" height="28" fill="#102d30"><title>Week 45: 43</title></rect>
+  <rect x="768" y="234" width="11" height="9" fill="#102d30"><title>Week 46: 7</title></rect>
+  <rect x="784" y="237" width="11" height="6" fill="#102d30"><title>Week 47: 1</title></rect>
+  <rect x="800" y="233" width="11" height="10" fill="#102d30"><title>Week 48: 9</title></rect>
+  <rect x="816" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 49: 0</title></rect>
+  <rect x="832" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 50: 0</title></rect>
+  <rect x="848" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 51: 0</title></rect>
+  <rect x="864" y="237" width="11" height="6" fill="#102d30"><title>Week 52: 2</title></rect>
+  <g transform="translate(1059 123)" fill="#102d30">
+    <path d="M-36-69h72q22 0 22 22v70q0 20-18 20h-80q-18 0-18-20v-70q0-22 22-22Z"/>
+    <path d="M-28 37-65 76h19l14-15h64l14 15h19L28 37h-12l12 16h-56l12-16Z"/>
+    <path d="M-44-38H-5V0h-39zm49 0h39V0H5z" fill="#fff2d6"/>
+    <path d="M-18-54h36" stroke="#fa4927" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="-34" cy="22" r="8" fill="#fff2d6"/><circle cx="34" cy="22" r="8" fill="#fff2d6"/>
+  </g>
+  <text x="1059" y="242" text-anchor="middle" style="font-size:29px;letter-spacing:3px">@SRIMI1</text>
+</g>
+</svg>

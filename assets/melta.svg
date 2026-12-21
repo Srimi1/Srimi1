@@ -1,0 +1,40 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="586" height="348" viewBox="0 -7 586 348" role="img">
+<title>Melta · A pet for your battery bar</title>
+<defs>
+  <clipPath id="frame"><rect width="586" height="334" rx="18"/></clipPath>
+  <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle r="1.1" cx="2" cy="2" fill="#102d30"/></pattern>
+  <path id="shine" d="M0-20Q2-2 17 0Q2 2 0 20Q-2 2-17 0Q-2-2 0-20" fill="#fff2d6"/>
+</defs>
+<style>
+  #still:target *{animation:none!important}
+  .i{fill:#102d30}.p{fill:#fff2d6}.r{fill:#fa4927}.t{fill:#71b9ae}.g{fill:#ffc26f}
+  .line{stroke:#102d30;stroke-width:6;stroke-linejoin:round;stroke-linecap:round;fill:none}
+  @media(prefers-reduced-motion:no-preference){.charge{animation:charge 6s ease-in-out infinite alternate;transform-origin:128px 0}.pet{animation:walk 6s ease-in-out infinite alternate}}
+@keyframes charge{from{transform:scaleX(.56)}to{transform:scaleX(1.26)}}
+@keyframes walk{from{transform:translateX(-96px)}to{transform:translateX(56px)}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="586" height="334" fill="#bcb2ed"/>
+
+<circle cx="301" cy="149" r="130" fill="url(#dots)" opacity=".21"/>
+
+<rect x="106" y="116" width="362" height="90" rx="21" class="i"/>
+<rect x="451" y="141" width="32" height="40" rx="8" class="i"/>
+<rect x="118" y="128" width="338" height="66" rx="11" class="p"/>
+<rect x="128" y="138" width="218" height="46" rx="5" class="t charge"/>
+<path class="i" d="M298 134l-30 31h19l-6 23 31-34h-19z"/>
+<g class="pet">
+  <path class="i" d="M298 44h14V30h14v14h45V30h14v14h14v48h-13v12h-9v12h-22v-12h-20v12h-22v-12h-15Z"/>
+  <path class="g" d="M308 54h81v32h-12v9h-57v-9h-12Z"/>
+  <path class="i" d="M321 62h9v12h-9zm43 0h9v12h-9zm-24 13h14v8h-14z"/>
+  <path class="r" d="M316 78h15v6h-15zm48 0h15v6h-15z"/>
+</g>
+<use href="#shine" x="167" y="73"/><use href="#shine" x="458" y="73"/>
+<rect width="586" height="114" y="220" fill="#bcb2ed"/>
+<g aria-label="Melta" fill="#102d30" transform="translate(24 268) scale(1.000 1)"><path d="M40.7 0L30.6 0L30.6-11.4Q30.6-13.5 30.8-15.8Q30.9-18.0 31.1-19.5Q31.3-21.0 31.3-21.4L31.3-21.4L31.1-21.4L25.3 0L17.3 0L11.5-21.4L11.3-21.4Q11.3-21.0 11.5-19.5Q11.7-18.0 11.9-15.8Q12.1-13.5 12.1-11.4L12.1-11.4L12.1 0L2.8 0L2.8-31.6L17.1-31.6L21.9-13.4L22.1-13.4L26.8-31.6L40.7-31.6L40.7 0ZM57.5-24.8Q64.2-24.8 67.7-21.7Q71.3-18.6 71.3-12.1L71.3-12.1L71.3-10.6L53.0-10.6Q53.0-8.0 54.2-6.6Q55.4-5.3 57.9-5.3L57.9-5.3Q60.2-5.3 61.3-6.3Q62.4-7.2 62.4-8.8L62.4-8.8L71.3-8.8Q71.3-4.4 67.9-1.9Q64.5 0.6 58.1 0.6L58.1 0.6Q51.3 0.6 47.6-2.6Q43.9-5.8 43.9-12.1L43.9-12.1Q43.9-18.4 47.5-21.6Q51.2-24.8 57.5-24.8L57.5-24.8ZM57.9-19.0Q53.6-19.0 53.1-14.9L53.1-14.9L62.0-14.9Q62.0-16.8 60.9-17.9Q59.8-19.0 57.9-19.0L57.9-19.0ZM84.0 0L74.8 0L74.8-33.4L84.0-33.4L84.0 0ZM99.6-24.3L104.8-24.3L104.8-18.1L99.6-18.1L99.6-8.8Q99.6-7.2 100.2-6.4Q100.7-5.7 102.2-5.7L102.2-5.7L104.8-5.7L104.8-0.3Q103.7 0.1 101.9 0.3Q100.2 0.6 98.9 0.6L98.9 0.6Q94.9 0.6 92.7-0.9Q90.5-2.4 90.5-5.9L90.5-5.9L90.5-18.1L87.1-18.1L87.1-24.3L90.8-24.3L92.8-31.6L99.6-31.6L99.6-24.3ZM119.8-24.8Q125.4-24.8 128.9-23.0Q132.4-21.1 132.4-16.9L132.4-16.9L132.4-7.5Q132.4-6.7 132.8-6.2Q133.1-5.7 133.9-5.7L133.9-5.7L135.5-5.7L135.5-0.4Q135.4-0.3 134.8-0.1Q134.2 0.1 133.2 0.3Q132.1 0.6 130.7 0.6L130.7 0.6Q128.1 0.6 126.3-0.3Q124.6-1.1 124.0-2.5L124.0-2.5Q122.2-1.1 120.1-0.3Q117.9 0.6 115 0.6L115 0.6Q106.4 0.6 106.4-6.3L106.4-6.3Q106.4-9.8 108.4-11.7Q110.3-13.5 113.8-14.2Q117.4-14.9 123.2-14.9L123.2-14.9L123.2-16.1Q123.2-17.5 122.2-18.3Q121.3-19.0 119.7-19.0L119.7-19.0Q118.3-19.0 117.2-18.5Q116.2-18.0 116.2-16.9L116.2-16.9L116.2-16.7L107.2-16.7Q107.1-16.9 107.1-17.3L107.1-17.3Q107.1-20.8 110.4-22.8Q113.7-24.8 119.8-24.8L119.8-24.8ZM123.2-10.6Q119.3-10.6 117.5-9.7Q115.6-8.9 115.6-7.5L115.6-7.5Q115.6-5.2 118.7-5.2L118.7-5.2Q120.5-5.2 121.9-6.1Q123.2-7.1 123.2-8.5L123.2-8.5L123.2-10.6Z"/></g>
+<text x="27" y="308" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="bold" fill="#102d30" >A pet for your battery bar</text>
+<text x="26" y="43" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="bold" fill="#102d30" letter-spacing="1.5">ANDROID</text>
+<g transform="translate(538 46) scale(0.9)"><circle r="25" fill="#fff2d6"/><path d="M-9 9 9-9m-17 0H9V8" fill="none" stroke="#102d30" stroke-width="4"/></g>
+
+</g>
+</svg>

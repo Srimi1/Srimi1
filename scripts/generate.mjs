@@ -1,4 +1,5 @@
-import { readFile, writeFile, copyFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
+import { activityTicket } from "./ticket.mjs";
 import { summarize } from "../docs/profile-data.mjs";
 
 const read = (path) => readFile(path, "utf8").then(JSON.parse);
@@ -62,8 +63,8 @@ chart +=
     12,
     "muted",
   ) + "</svg>";
-await writeFile("assets/rhythm.svg", chart);
-await copyFile("assets/rhythm.svg", "docs/assets/rhythm.svg");
+await writeFile("assets/rhythm.svg", activityTicket(data.weeks, repos));
+await writeFile("docs/assets/rhythm.svg", chart);
 
 console.log(
   `Generated public activity chart: ${repos.length} public repos, ${stats.days} calendar days.`,
