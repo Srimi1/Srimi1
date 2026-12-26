@@ -337,7 +337,7 @@
     "fork": false,
     "archived": false,
     "stargazers_count": 0,
-    "pushed_at": "2026-12-19T02:22:20Z"
+    "pushed_at": "2026-12-26T02:22:18Z"
   },
   {
     "name": "muse--claude",
@@ -510,6 +510,16 @@
     "pushed_at": "2025-07-16T15:27:33Z"
   },
   {
+    "name": "railtrace",
+    "html_url": "https://github.com/Srimi1/railtrace",
+    "description": "Offline Android train tracker for Indian Railways: GPS + cell-tower matching against a bundled all-India timetable",
+    "language": "Kotlin",
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "pushed_at": "2026-12-25T09:11:34Z"
+  },
+  {
     "name": "Re-SPSS",
     "html_url": "https://github.com/Srimi1/Re-SPSS",
     "description": "Pre-alpha, nothing usable yet. A planned free and open source (GPL-3.0-or-later) statistics app that will run SPSS® syntax and open and save .sav files offline, built on GNU PSPP compiled to WebAssembly. Not affiliated with IBM.",
@@ -587,7 +597,7 @@
     "fork": false,
     "archived": false,
     "stargazers_count": 0,
-    "pushed_at": "2026-12-24T07:30:30Z"
+    "pushed_at": "2026-12-25T07:44:58Z"
   },
   {
     "name": "sxcmt-attend",
@@ -638,6 +648,16 @@
     "archived": false,
     "stargazers_count": 0,
     "pushed_at": "2026-06-17T18:17:31Z"
+  },
+  {
+    "name": "Train-gps",
+    "html_url": "https://github.com/Srimi1/Train-gps",
+    "description": "100% Offline-First 2D Vector Indian Railways Live Train Tracker for Android — Monochrome UI, GPS + 1.67M Cell Towers, Wireframe Telemetry & Optional Supabase Sync",
+    "language": "Kotlin",
+    "fork": false,
+    "archived": false,
+    "stargazers_count": 0,
+    "pushed_at": "2026-12-26T07:20:32Z"
   },
   {
     "name": "travel-hacking-toolkit",

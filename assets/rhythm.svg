@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="278" viewBox="0 0 1200 278" role="img" aria-labelledby="title desc">
-<title id="title">GitHub activity from 27 DEC 2025 to 25 DEC 2026</title>
-<desc id="desc">758 contributions on 96 days. 53 public repositories excluding forks. Each bar is one week, oldest first.</desc>
+<title id="title">GitHub activity from 28 DEC 2025 to 26 DEC 2026</title>
+<desc id="desc">774 contributions on 98 days. 55 public repositories excluding forks. Each bar is one week, oldest first.</desc>
 <style>
   text{font: bold 23px Menlo,Consolas,monospace;letter-spacing:1px;fill:#102d30}
   .big{font:900 65px Helvetica,Arial,sans-serif;letter-spacing:-2px}
@@ -13,11 +13,11 @@
   <rect x="917" width="283" height="278" fill="#fa4927"/>
   <path d="M917 25V253" stroke="#102d30" stroke-width="4" stroke-dasharray="10 8"/>
   <text x="48" y="49">GITHUB / 52 WEEKS</text>
-  <text x="872" y="49" text-anchor="end">27 DEC 2025 → 25 DEC 2026</text>
+  <text x="872" y="49" text-anchor="end">28 DEC 2025 → 26 DEC 2026</text>
   <path d="M48 68H875" stroke="#102d30" stroke-width="2"/>
-  <text class="big" x="46" y="132">758</text>
-  <text class="big" x="359" y="132">96</text>
-  <text class="big" x="616" y="132">53</text>
+  <text class="big" x="46" y="132">774</text>
+  <text class="big" x="359" y="132">98</text>
+  <text class="big" x="616" y="132">55</text>
   <text x="48" y="165">CONTRIBUTIONS</text>
   <text x="360" y="165">ACTIVE DAYS</text>
   <text x="619" y="165">ORIGINAL REPOS</text>
@@ -34,18 +34,18 @@
   <rect x="208" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 11: 0</title></rect>
   <rect x="224" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 12: 0</title></rect>
   <rect x="240" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 13: 0</title></rect>
-  <rect x="256" y="237" width="11" height="6" fill="#102d30"><title>Week 14: 3</title></rect>
+  <rect x="256" y="236" width="11" height="7" fill="#102d30"><title>Week 14: 4</title></rect>
   <rect x="272" y="229" width="11" height="14" fill="#102d30"><title>Week 15: 20</title></rect>
   <rect x="288" y="234" width="11" height="9" fill="#102d30"><title>Week 16: 8</title></rect>
-  <rect x="304" y="234" width="11" height="9" fill="#102d30"><title>Week 17: 9</title></rect>
-  <rect x="320" y="235" width="11" height="8" fill="#102d30"><title>Week 18: 7</title></rect>
-  <rect x="336" y="233" width="11" height="10" fill="#102d30"><title>Week 19: 12</title></rect>
+  <rect x="304" y="234" width="11" height="9" fill="#102d30"><title>Week 17: 8</title></rect>
+  <rect x="320" y="232" width="11" height="11" fill="#102d30"><title>Week 18: 12</title></rect>
+  <rect x="336" y="235" width="11" height="8" fill="#102d30"><title>Week 19: 7</title></rect>
   <rect x="352" y="231" width="11" height="12" fill="#102d30"><title>Week 20: 16</title></rect>
-  <rect x="368" y="224" width="11" height="19" fill="#102d30"><title>Week 21: 31</title></rect>
-  <rect x="384" y="227" width="11" height="16" fill="#102d30"><title>Week 22: 25</title></rect>
-  <rect x="400" y="234" width="11" height="9" fill="#102d30"><title>Week 23: 10</title></rect>
-  <rect x="416" y="238" width="11" height="5" fill="#102d30"><title>Week 24: 1</title></rect>
-  <rect x="432" y="232" width="11" height="11" fill="#102d30"><title>Week 25: 13</title></rect>
+  <rect x="368" y="214" width="11" height="29" fill="#102d30"><title>Week 21: 52</title></rect>
+  <rect x="384" y="236" width="11" height="7" fill="#102d30"><title>Week 22: 4</title></rect>
+  <rect x="400" y="233" width="11" height="10" fill="#102d30"><title>Week 23: 10</title></rect>
+  <rect x="416" y="236" width="11" height="7" fill="#102d30"><title>Week 24: 4</title></rect>
+  <rect x="432" y="233" width="11" height="10" fill="#102d30"><title>Week 25: 10</title></rect>
   <rect x="448" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 26: 0</title></rect>
   <rect x="464" y="237" width="11" height="6" fill="#102d30"><title>Week 27: 2</title></rect>
   <rect x="480" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 28: 0</title></rect>
@@ -53,26 +53,26 @@
   <rect x="512" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 30: 0</title></rect>
   <rect x="528" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 31: 0</title></rect>
   <rect x="544" y="237" width="11" height="6" fill="#102d30"><title>Week 32: 3</title></rect>
-  <rect x="560" y="235" width="11" height="8" fill="#102d30"><title>Week 33: 7</title></rect>
-  <rect x="576" y="209" width="11" height="34" fill="#102d30"><title>Week 34: 65</title></rect>
-  <rect x="592" y="172" width="11" height="71" fill="#fa4927"><title>Week 35: 149</title></rect>
-  <rect x="608" y="209" width="11" height="34" fill="#102d30"><title>Week 36: 65</title></rect>
-  <rect x="624" y="224" width="11" height="19" fill="#102d30"><title>Week 37: 31</title></rect>
-  <rect x="640" y="227" width="11" height="16" fill="#102d30"><title>Week 38: 25</title></rect>
-  <rect x="656" y="233" width="11" height="10" fill="#102d30"><title>Week 39: 12</title></rect>
-  <rect x="672" y="211" width="11" height="32" fill="#102d30"><title>Week 40: 62</title></rect>
-  <rect x="688" y="188" width="11" height="55" fill="#102d30"><title>Week 41: 112</title></rect>
-  <rect x="704" y="238" width="11" height="5" fill="#102d30"><title>Week 42: 1</title></rect>
-  <rect x="720" y="236" width="11" height="7" fill="#102d30"><title>Week 43: 4</title></rect>
-  <rect x="736" y="223" width="11" height="20" fill="#102d30"><title>Week 44: 34</title></rect>
-  <rect x="752" y="230" width="11" height="13" fill="#102d30"><title>Week 45: 17</title></rect>
+  <rect x="560" y="234" width="11" height="9" fill="#102d30"><title>Week 33: 9</title></rect>
+  <rect x="576" y="205" width="11" height="38" fill="#102d30"><title>Week 34: 72</title></rect>
+  <rect x="592" y="172" width="11" height="71" fill="#fa4927"><title>Week 35: 144</title></rect>
+  <rect x="608" y="197" width="11" height="46" fill="#102d30"><title>Week 36: 89</title></rect>
+  <rect x="624" y="236" width="11" height="7" fill="#102d30"><title>Week 37: 5</title></rect>
+  <rect x="640" y="227" width="11" height="16" fill="#102d30"><title>Week 38: 24</title></rect>
+  <rect x="656" y="229" width="11" height="14" fill="#102d30"><title>Week 39: 19</title></rect>
+  <rect x="672" y="213" width="11" height="30" fill="#102d30"><title>Week 40: 54</title></rect>
+  <rect x="688" y="186" width="11" height="57" fill="#102d30"><title>Week 41: 113</title></rect>
+  <rect x="704" y="237" width="11" height="6" fill="#102d30"><title>Week 42: 3</title></rect>
+  <rect x="720" y="237" width="11" height="6" fill="#102d30"><title>Week 43: 2</title></rect>
+  <rect x="736" y="219" width="11" height="24" fill="#102d30"><title>Week 44: 42</title></rect>
+  <rect x="752" y="234" width="11" height="9" fill="#102d30"><title>Week 45: 8</title></rect>
   <rect x="768" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 46: 0</title></rect>
-  <rect x="784" y="236" width="11" height="7" fill="#102d30"><title>Week 47: 5</title></rect>
-  <rect x="800" y="236" width="11" height="7" fill="#102d30"><title>Week 48: 5</title></rect>
+  <rect x="784" y="234" width="11" height="9" fill="#102d30"><title>Week 47: 8</title></rect>
+  <rect x="800" y="237" width="11" height="6" fill="#102d30"><title>Week 48: 2</title></rect>
   <rect x="816" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 49: 0</title></rect>
   <rect x="832" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 50: 0</title></rect>
   <rect x="848" y="238" width="11" height="5" fill="#c8c5ac"><title>Week 51: 0</title></rect>
-  <rect x="864" y="236" width="11" height="7" fill="#102d30"><title>Week 52: 4</title></rect>
+  <rect x="864" y="229" width="11" height="14" fill="#102d30"><title>Week 52: 20</title></rect>
   <g transform="translate(1059 123)" fill="#102d30">
     <path d="M-36-69h72q22 0 22 22v70q0 20-18 20h-80q-18 0-18-20v-70q0-22 22-22Z"/>
     <path d="M-28 37-65 76h19l14-15h64l14 15h19L28 37h-12l12 16h-56l12-16Z"/>
